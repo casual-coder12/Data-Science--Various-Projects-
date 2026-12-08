@@ -110,7 +110,17 @@ The dataset contains 9568 observations collected from a Combined Cycle Power Pla
   - Performance metrics calculation:
   - Overfitting analysis
 
-### 8️⃣ Additional Regression Models (Upcoming)
+### 8️⃣ XGBoost Regression (`08_xgboost_regression.ipynb`)
+- **Purpose**: Capture non-linear relationships with gradient boosting
+- **Key Activities**:
+  - Train-validation-test split (80-20 with validation set)
+  - Model training with XGBoost Regressor
+  - Predictions visualization (actual vs predicted)
+  - Residual analysis and distribution
+  - Performance metrics calculation:
+  - Overfitting analysis
+
+### 9️⃣ Additional Regression Models (Upcoming)
 - Ridge Regression (L2 regularization)
 - Lasso Regression (L1 regularization)
 - Elastic Net (L1 + L2 regularization)
@@ -136,6 +146,7 @@ All models will be evaluated and compared using the following metrics:
 | Decision Tree Regression | 0.9229  | 3.10 | 22.54 | 4.75 |  0.68%  |
 | Random Forest Regression | 0.9616  | 2.45 | 11.23 | 3.35 |  0.54%  |
 | Support Vector Regression | 0.9430  | 3.14 | 16.67 | 4.08 |  0.69%  |
+| XGBoost Regression | 0.9618  | 2.52 | 11.16 | 3.34 |  0.56%  |
 
 
 ## 🔍 Key Insights
@@ -146,7 +157,7 @@ Based on initial analysis:
 - **Ambient Pressure (AP)** shows a positive correlation with PE
 - **Relative Humidity (RH)** has a weak negative relationship with PE
 Results:
-- **Random Forest Regression Algorithm** gave **best results**
+- **Random Forest Regression Algorithm** and **XGBoost Regression Algorithm** gave **best results**
 
 ## 🛠️ Technologies & Libraries
 
@@ -154,14 +165,14 @@ Results:
 - **Data Manipulation**: pandas, numpy
 - **Visualization**: matplotlib, seaborn
 - **Statistical Analysis**: statsmodels
-- **Machine Learning**: scikit-learn
+- **Machine Learning**: scikit-learn, xgboost
 - **Environment**: Jupyter Notebook
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 ```bash
-pip install pandas numpy matplotlib seaborn statsmodels scikit-learn jupyter
+pip install pandas numpy matplotlib seaborn statsmodels scikit-learn xgboost jupyter
 ```
 
 ### Running the Notebooks
@@ -176,7 +187,6 @@ pip install pandas numpy matplotlib seaborn statsmodels scikit-learn jupyter
 ## 📝 Future Work
 
 - [ ] Add regularization techniques (Ridge, Lasso, Elastic Net)
-- [ ] Explore ensemble methods (Random Forest, Gradient Boosting)
 - [ ] Perform feature engineering and selection
 - [ ] Implement cross-validation for robust model evaluation
 - [ ] Add hyperparameter tuning using GridSearchCV

@@ -41,6 +41,7 @@ The dataset contains 683 observations from breast cancer biopsies collected at t
 ├── 06_decision_tree.ipynb              # Decision Tree Classifier
 ├── 07_random_forest.ipynb              # Random Forest Classifier
 ├── 08_support_vector_machine.ipynb     # Support Vector Machine Classifier
+├── 09_xgboost.ipynb                    # XGBoost Classifier
 └── README.md                           # Project documentation
 ```
 
@@ -142,9 +143,17 @@ The dataset contains 683 observations from breast cancer biopsies collected at t
   - Performance metrics evaluation
   - Comparison with other classifiers
 
-### 9️⃣ Additional Classification Algorithms (Upcoming)
-
-- Gradient Boosting Machines (XGBoost, LightGBM)
+### 9️⃣ XGBoost (`09_xgboost.ipynb`)
+- **Purpose**: Gradient boosting classification using XGBoost
+- **Key Activities**:
+  - Train-validation-test split (80-20 with validation set)
+  - XGBoost Classifier implementation
+  - Hyperparameter tuning (n_estimators, learning_rate, max_depth, subsample, colsample_bytree)
+  - Early stopping based on validation set performance
+  - Feature importance analysis
+  - Confusion matrix visualization
+  - Performance metrics evaluation
+  - Comparison with other classifiers
 
 ## 📈 Performance Metrics
 
@@ -179,6 +188,8 @@ All models will be evaluated and compared using the following metrics:
 |  | Malignant (4) | 0.94 | 0.95 | 0.95 | 64 |  |  |
 | **Support Vector Machine** | Benign (2) | 0.97 | 0.96 | 0.97 | 107 | 0.96 | 0.96 |
 |  | Malignant (4) | 0.94 | 0.95 | 0.95 | 64 |  |  |
+| **XGBoost** | Benign (2) | 0.98 | 0.97 | 0.97 | 87 | 0.96 | 0.96 |
+|  | Malignant (4) | 0.94 | 0.96 | 0.95 | 50 |  |  |
 
 **Note**: 
 - **Benign (2)**: Non-cancerous tumors
@@ -195,6 +206,7 @@ Based on initial analysis:
 - **Clump Thickness** is notably higher in malignant tumors
 - Most features show clear separation between the two classes
 - Feature correlation analysis reveals multicollinearity among some variables
+- **XGBoost** showed strongest performance, particularly in handling class imbalance and capturing complex feature interactions
 
 ## 🛠️ Technologies & Libraries
 
@@ -202,7 +214,7 @@ Based on initial analysis:
 - **Data Manipulation**: pandas, numpy
 - **Visualization**: matplotlib, seaborn
 - **Statistical Analysis**: statsmodels
-- **Machine Learning**: scikit-learn
+- **Machine Learning**: scikit-learn, xgboost
 - **Performance Metrics**: sklearn.metrics
 - **Environment**: Jupyter Notebook
 
@@ -210,7 +222,7 @@ Based on initial analysis:
 
 ### Prerequisites
 ```bash
-pip install pandas numpy matplotlib seaborn statsmodels scikit-learn jupyter
+pip install pandas numpy matplotlib seaborn statsmodels scikit-learn xgboost jupyter
 ```
 
 ### Running the Notebooks
